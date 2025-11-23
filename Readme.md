@@ -2,7 +2,7 @@ Interactive Quiz App
 
 A simple, elegant, and fully responsive Quiz Application built using HTML, CSS, and JavaScript. The app provides smooth UI, strong typography, and an engaging user experience across all screen sizes.
 
-For Live Demo : [click here](https://ashehzadkhan/github.io/interactive-quiz)
+For Live Demo : [click here](https://ashehzadkhan.github.io/interactive-quiz)
 
 Features
 
