@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz</title>
+    <link rel="stylesheet" href="./Styles/style.css" />
+    <link rel="stylesheet" href="./Styles/media.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>General Knowledge Quest</h1>
+        <p class="subtitle">
+          Test your knowledge with our premium quiz experience
+        </p>
+      </header>
+      <div class="progress-bar">
+        <div class="progress" id="progress"></div>
+      </div>
+
+      <!-- Quiz Screen -->
+
+      <div class="screen quiz-screen active" id="quiz-screen">
+        <div class="question-container">
+          <div class="question-number" id="question-number">
+            Question 1 of 10
+          </div>
+          <div class="question-text" id="question-text"></div>
+        </div>
+        <div class="options-container" id="options-container"></div>
+        <div class="feedback" id="feedback"></div>
+        <div class="navigation">
+          <button class="btn" id="submit-btn">Submit Answer</button>
+        </div>
+      </div>
+
+      <!-- Result Screen -->
+
+      <div class="screen result-screen" id="result-screen">
+        <h2>Quiz Completed!</h2>
+        <div class="score-text">Your Score:</div>
+        <div class="score-value" id="score-value">0/10</div>
+      </div>
+    </div>
+    <script src="./JavaScript/Questions.js"></script>
+    <script src="./JavaScript/Quiz.js"></script>
+  </body>
+</html>
